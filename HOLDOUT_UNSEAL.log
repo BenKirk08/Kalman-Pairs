@@ -1,0 +1,1 @@
+2026-12-30 15:59:56  pairs e68c2bfeca8615f9  ./build/BackTester walkforward Data/Input/yahoo/pairs.csv --arms K,S --sizing gross --select-margin 1.25 --design-until 2015-12-31 --unseal-holdout --out Data/Output/portfolio/yahoo

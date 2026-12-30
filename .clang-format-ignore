@@ -1,0 +1,25 @@
+#older version that only does a pair at a time -> new engine gets checked against it
+Backtest.cpp
+Backtest.h
+Cointegration.cpp
+Cointegration.h
+DataLoader.cpp
+DataLoader.h
+Evaluation.cpp
+Evaluation.h
+Filters.cpp
+Filters.h
+Kalman.cpp
+Kalman.h
+Matrix.h
+Metrics.cpp
+Metrics.h
+Signals.cpp
+Signals.h
+Trading.cpp
+Trading.h
+WalkForward.cpp
+WalkForward.h
+#hides the last few years
+Holdout.cpp
+Holdout.h

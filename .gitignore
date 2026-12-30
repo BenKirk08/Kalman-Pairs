@@ -1,0 +1,39 @@
+#big files of prices
+ALLDATA/
+Data/Input/stooq/
+
+#made by building / running it
+build/
+build-*/
+.venv/
+.cache/
+.DS_Store
+__pycache__/
+*.pyc
+
+#made up prices -> only needed while monte carlo's running
+Data/Output/montecarlo/paths_tmp/
+
+#big results files -> tools/reproduce.sh makes them again so only summaries are kept
+Data/Output/portfolio/**/*_tradepnl.csv
+Data/Output/portfolio/**/*_trades.csv
+Data/Output/portfolio/**/*_screen.csv
+Data/Output/portfolio/dev/*_daily.csv
+Data/Output/portfolio/full/*_daily.csv
+Data/Output/portfolio/design/
+
+#real prices -> only the made up ones are shared
+Data/Input/*
+!Data/Input/synthetic/
+
+#big results files + ones with real prices in
+Data/Output/**/*_daily.csv
+Data/Output/**/*_trades.csv
+Data/Output/**/*_tradepnl.csv
+Data/Output/**/*_screen.csv
+Data/Output/**/*_market.csv
+!Data/Output/**/*_mc_market.csv
+
+#only for my editor
+.vscode/
+compile_commands.json
